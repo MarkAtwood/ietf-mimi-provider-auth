@@ -747,7 +747,7 @@ signer against these bytes.
   document does not define that.
 
 * Keys could also be published in the directory document instead of DNS.
-  That would rest their trust on the target's TLS server certificate,
+  That would rest their trust on the source provider's TLS server certificate,
   which is to say on the Web PKI, which is the thing this document is
   trying to stop depending on for the client side.
 
